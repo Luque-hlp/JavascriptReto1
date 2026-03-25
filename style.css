@@ -1,0 +1,84 @@
+body {
+    background: #f5f0e8;
+    font-family: 'Caveat', cursive;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+h1 {
+    font-size: 3rem;
+    color: #2c2c6e;
+    margin-bottom: 8px;
+    text-decoration: underline wavy #e05c5c;
+  }
+
+.marcador {
+    font-size: 1.5rem;
+    color: #444;
+    margin-bottom: 24px;
+  }
+
+.marcador span {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c2c6e;
+  }
+
+.arena {
+    display: flex;
+    gap: 40px;
+    font-size: 5rem;
+    margin-bottom: 16px;
+  }
+
+.jugada {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #666;
+  }
+
+.resultado {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #e05c5c;
+    margin-bottom: 24px;
+    min-height: 40px;
+  }
+
+.botones {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+button {
+    background: white;
+    border: 2px solid #2c2c6e;
+    border-radius: 8px;
+    font-family: 'Caveat', cursive;
+    font-size: 1.3rem;
+    padding: 10px 18px;
+    cursor: pointer;
+    color: #2c2c6e;
+    transition: background 0.15s;
+}
+
+button:hover {
+    background: #e8ecff;
+  }
+
+.btn-reset {
+    font-size: 1rem;
+    border-color: #aaa;
+    color: #888;
+    padding: 6px 14px;
+  }
+
+.btn-reset:hover {
+    background: #f0f0f0;
+  }
+

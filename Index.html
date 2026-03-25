@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+    <link rel = "stylesheet" href="style.css">
+    <title>Cachipun</title>
+</head>
+<body>
+    <h1>✂️ Cachipún</h1>
+
+    <p class="marcador">
+      Tú: <span id="puntajeTu">0</span>
+      CPU: <span id="puntajeCPU">0</span>
+    </p>
+  
+    <div class="arena">
+      <div class="jugada">
+        <div id="emojiTu">❓</div>
+        <div>Tú</div>
+      </div>
+      <div class="jugada">
+        <div id="emojiCPU">❓</div>
+        <div>CPU</div>
+      </div>
+    </div>
+  
+    <p class="resultado" id="resultado">Elige una opción 👇</p>
+  
+    <div class="botones">
+      <button onclick="jugar('piedra')">✊ Piedra</button>
+      <button onclick="jugar('papel')">✋ Papel</button>
+      <button onclick="jugar('tijera')">✌️ Tijera</button>
+    </div>
+  
+    <button class="btn-reset" onclick="reiniciar()">↺ Reiniciar</button>
+
+      <script src="script.js"></script>
+</body>
+</html>
